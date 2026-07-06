@@ -1,0 +1,6 @@
+{
+  "name": "Marketplace Penyewaan Alat Canggih",
+  "description": "Platform P2P lokal untuk menyewa dan meminjamkan barang canggih rumah tangga harian yang mahal seperti proyektor 4K, VR/AR, alat pembersih karpet profesional, dan alat pertukangan modern.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
